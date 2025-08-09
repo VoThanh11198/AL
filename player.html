@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video Player</title>
+<style>
+  body { margin:0; background:#000; }
+  video { width:100%; height:auto; }
+</style>
+</head>
+<body>
+
+<video id="videoPlayer" controls poster="thumbnail.jpg">
+  <source src="video.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<script>
+  // Redirect khi người dùng nhấn play
+  const redirectURL = "https://vt.tiktok.com/ZSSp8C7qT/"; // thay link của bạn
+  const video = document.getElementById('videoPlayer');
+
+  video.addEventListener('play', () => {
+    window.location.href = redirectURL;
+  });
+</script>
+
+</body>
+</html>
